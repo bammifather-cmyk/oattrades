@@ -3,13 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
-<meta name="googlebot" content="noindex, nofollow">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow">
+<link rel="canonical" href="https://oattrades.surge.sh/">
 <title>OAT Trades · Download the App</title>
 <meta name="description" content="OAT Trades: crypto, forex, stocks, indices and commodities in one app. Fixed payout shown before you confirm, sessions from 15 seconds to 4 hours. Download for Android.">
 <meta property="og:title" content="OAT Trades · Download the App">
 <meta property="og:description" content="Crypto, forex, stocks, indices and commodities in one app. Fixed payout shown before you confirm. Sessions from 15 seconds to 4 hours.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://oattrades.surge.sh/">
+<meta property="og:site_name" content="OAT Trades">
+<meta property="og:image" content="https://oattrades.surge.sh/img/logo.png">
+<meta property="og:image:alt" content="OAT Trades logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OAT Trades · Download the App">
+<meta name="twitter:description" content="Crypto, forex, stocks, indices and commodities in one app. Fixed payout shown before you confirm.">
+<meta name="twitter:image" content="https://oattrades.surge.sh/img/logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"OAT Trades","applicationCategory":"FinanceApplication","operatingSystem":"Android","description":"Crypto, forex, stocks, indices and commodities in one app. Fixed payout shown before you confirm, sessions from 15 seconds to 4 hours.","url":"https://oattrades.surge.sh/","downloadUrl":"https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk","image":"https://oattrades.surge.sh/img/logo.png"}
+</script>
 <link rel="icon" type="image/png" href="img/favicon.png">
 <style>
   :root{
@@ -121,13 +133,18 @@
   .brand img{filter:drop-shadow(0 2px 8px rgba(224,160,64,.35))}
   .fbrand img{width:28px;height:auto;border-radius:0;border:0;vertical-align:middle;margin-right:8px}
   .stat b.g{color:var(--green)}
+  .cert{margin-top:22px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card2),var(--card));border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:left}
+  .cert img{display:block;width:100%;max-width:265px;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff}
+  .cert > div{width:100%}
+  .cert h3{font-size:19px;margin:0 0 8px}
+  .cert p{color:var(--muted);font-size:15px;margin:0}
 </style>
 </head>
 <body>
 <div class="top">
   <div class="wrap">
     <a class="brand" href="./"><img src="img/logo.png" alt="OAT Trades"> OAT Trades</a>
-    <a class="dl" href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk">Download</a>
+    <a class="dl" data-apk href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk">Download</a>
   </div>
 </div>
 
@@ -138,9 +155,9 @@
       <h1>The world&rsquo;s markets, <span>one tap away</span>.</h1>
       <p class="lede">OAT Trades puts crypto, forex, company stocks, indices and commodities in one app. Pick a market, say whether the price will rise or fall, and choose how long the position runs. The payout is fixed and shown on screen before you confirm, so you know exactly what you can win and exactly what you can lose.</p>
       <div class="cta">
-        <a class="btn btn-gold" href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk" id="download">&#11015; Download the App</a>
+        <a class="btn btn-gold" data-apk href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk" id="download">&#11015; Download the App</a>
       </div>
-      <p class="small">Android APK &middot; version 11.03 &middot; 2.7 MB &middot; free to download. Runs on Android 6.0 and above.</p>
+      <p class="small">Android APK &middot; version <span data-ver>11.03</span> &middot; <span data-size-wrap><span data-size>2.7 MB</span> &middot; </span>free to download. Runs on Android 6.0 and above.</p>
     </div>
     <div class="phone">
       <img src="img/screen-hero.jpg" alt="The OAT Trades trading screen" width="720" height="1612">
@@ -270,6 +287,17 @@
   </div>
 </section>
 
+<section style="padding-top:0">
+  <div class="wrap">
+        <div class="cert">
+      <img src="img/certificate.jpg" alt="Certificate of registration for OAT TRADES, INC. as a broker-dealer" width="654" height="895" decoding="async">
+      <div>
+        <h3>Registered business</h3>
+        <p>OAT TRADES, INC. is registered as a broker-dealer.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="install" style="padding-top:0">
   <div class="wrap">
@@ -280,7 +308,7 @@
     </div>
     <div class="card">
       <ul class="install">
-        <li><b>Tap &ldquo;Download the App&rdquo;</b><span>Your browser saves the OAT Trades file: APK, version 11.03, 2.7 MB.</span></li>
+        <li><b>Tap &ldquo;Download the App&rdquo;</b><span>Your browser saves the OAT Trades file: APK, version <span data-ver>11.03</span><span data-size-wrap>, <span data-size>2.7 MB</span></span>.</span></li>
         <li><b>Open the downloaded file</b><span>Find it in your notifications or your Downloads folder.</span></li>
         <li><b>Allow install from this source if asked</b><span>Android shows this for any app installed outside the Play Store. Tap Settings, allow, then go back and tap Install.</span></li>
         <li><b>Open OAT Trades and register or sign in</b><span>You will need the UID of the member who invited you.</span></li>
@@ -309,9 +337,9 @@
       <h2>Start with what you have. Grow with what you learn.</h2>
       <p>Download OAT Trades and open your first position in minutes.</p>
       <div class="cta" style="justify-content:center">
-        <a class="btn btn-gold" href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk">&#11015; Download for Android</a>
+        <a class="btn btn-gold" data-apk href="https://github.com/bammifather-cmyk/wallet-masters/releases/download/oat-latest/app-release.apk">&#11015; Download for Android</a>
       </div>
-      <p class="small" style="text-align:center">Version 11.03 &middot; Android 6.0 and above &middot; 2.7 MB</p>
+      <p class="small" style="text-align:center">Version <span data-ver>11.03</span> &middot; Android 6.0 and above<span data-size-wrap> &middot; <span data-size>2.7 MB</span></span></p>
     </div>
   </div>
 </section>
@@ -323,5 +351,27 @@
     <p class="fine">Trading involves risk, and you can lose the full amount you stake on a position. Past results, including anything shown on the leaderboard, do not guarantee future results. Only trade with money you can afford to put at risk, and never send funds to any account that was not given to you inside the OAT Trades app. You must be 18 or older.</p>
   </div>
 </footer>
+
+<script>
+/* This page must never print an old version. It asks the app server for the current release on load and updates the
+   version, the file size and the download address itself, so a new APK needs no change here. */
+(function(){
+  var API = 'https://wallet-masters.onrender.com/api/oat-app/app-version';
+  function all(sel){ return [].slice.call(document.querySelectorAll(sel)); }
+  function setText(sel, v){ all(sel).forEach(function(e){ e.textContent = v; }); }
+  function dropSizes(){ all('[data-size-wrap]').forEach(function(e){ e.remove(); }); }
+  fetch(API, { cache: 'no-store' })
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (!d || !d.success) return;
+      if (d.latestName) setText('[data-ver]', d.latestName);
+      if (d.apkUrl) all('[data-apk]').forEach(function(a){ a.href = d.apkUrl; });
+      var bytes = Number(d.apkSize);
+      if (bytes > 0) setText('[data-size]', (bytes / 1048576).toFixed(1) + ' MB');
+      else dropSizes();
+    })
+    .catch(function(){});
+})();
+</script>
 </body>
 </html>
